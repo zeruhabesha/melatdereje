@@ -3,14 +3,10 @@ const nextConfig = {
   // Enable React strict mode (recommended for development)
   reactStrictMode: true,
   
-  // Experimental features
-  experimental: {
-    turbo: {
-      rules: {
-        // Add any module rules here if needed
-      }
-    },
-    serverComponentsExternalPackages: ['@tremor/react']
+  turbopack: {
+    rules: {
+      // Add any module rules here if needed
+    }
   }
 };
 
