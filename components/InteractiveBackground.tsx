@@ -19,7 +19,7 @@ export default function InteractiveBackground() {
     if ('requestIdleCallback' in window) {
       return (window as Window & { requestIdleCallback: (cb: IdleRequestCallback) => number }).requestIdleCallback(cb);
     }
-    return window.setTimeout(cb, 0);
+    return (window as Window).setTimeout(cb, 0);
   }, []);
 
   const cancelIdle = useCallback((id: number) => {
